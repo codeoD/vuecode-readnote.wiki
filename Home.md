@@ -1,4 +1,4 @@
-Welcome to the vuecode-readnote wiki!
+本内容为阅读vue源码的笔记，仅供个人学习和参考。
 
 
 
